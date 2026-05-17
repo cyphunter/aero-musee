@@ -1,22 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  output: "export",
   images: {
-    formats: ["image/avif", "image/webp"],
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "www.morbihan-aero-musee.fr",
-      },
-      {
-        protocol: "https",
-        hostname: "morbihan-aero-musee.fr",
-      },
-      {
-        protocol: "https",
-        hostname: "cdn.e-monsite.com",
-      },
-    ],
+    unoptimized: true,
   },
   experimental: {
     optimizePackageImports: ["lucide-react", "framer-motion"],
